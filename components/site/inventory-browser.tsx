@@ -72,7 +72,7 @@ export function InventoryBrowser({ initialArea }: { initialArea?: string }) {
             <SelectTrigger aria-label="Filter by type">
               <SelectValue />
             </SelectTrigger>
-            <SelectContent>
+            <SelectContent className="bg-white">
               {TYPES.map((t) => (
                 <SelectItem key={t} value={t}>
                   {t}
@@ -84,7 +84,7 @@ export function InventoryBrowser({ initialArea }: { initialArea?: string }) {
             <SelectTrigger aria-label="Filter by area">
               <SelectValue />
             </SelectTrigger>
-            <SelectContent>
+            <SelectContent className="bg-white">
               {AREAS.map((a) => (
                 <SelectItem key={a} value={a}>
                   {a}
@@ -96,7 +96,7 @@ export function InventoryBrowser({ initialArea }: { initialArea?: string }) {
             <SelectTrigger aria-label="Filter by availability">
               <SelectValue />
             </SelectTrigger>
-            <SelectContent>
+            <SelectContent className="bg-white">
               {AVAILABILITY.map((a) => (
                 <SelectItem key={a} value={a}>
                   {a}
@@ -108,7 +108,7 @@ export function InventoryBrowser({ initialArea }: { initialArea?: string }) {
             <SelectTrigger aria-label="Sort results">
               <SelectValue />
             </SelectTrigger>
-            <SelectContent>
+            <SelectContent className="bg-white">
               <SelectItem value="traffic">Most traffic</SelectItem>
               <SelectItem value="price-asc">Price: low to high</SelectItem>
               <SelectItem value="price-desc">Price: high to low</SelectItem>
