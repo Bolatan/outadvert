@@ -35,7 +35,13 @@ const MILESTONES = [
 export default function AboutPage() {
   return (
     <>
-      <section className="gradient-hero py-20 sm:py-24">
+      <section
+        className="relative overflow-hidden bg-cover bg-center py-20 sm:py-24"
+        style={{
+          backgroundImage:
+            "linear-gradient(90deg, rgba(10, 15, 30, 0.94), rgba(16, 26, 51, 0.72)), url('https://images.unsplash.com/photo-1699480114704-ac153307d2a0?auto=format&fit=crop&w=2000&q=80')",
+        }}
+      >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
             <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
