@@ -159,7 +159,7 @@ export function InquiryForm() {
             <SelectTrigger aria-label="Billboard of interest">
               <SelectValue placeholder="Select a site" />
             </SelectTrigger>
-            <SelectContent>
+            <SelectContent className="bg-white">
               <SelectItem value="none">Not sure yet</SelectItem>
               {BILLBOARDS.map((b) => (
                 <SelectItem key={b.id} value={b.id}>
@@ -175,7 +175,7 @@ export function InquiryForm() {
             <SelectTrigger aria-label="Campaign goal">
               <SelectValue placeholder="Select a goal" />
             </SelectTrigger>
-            <SelectContent>
+            <SelectContent className="bg-white">
               <SelectItem value="none">Select a goal</SelectItem>
               {GOALS.map((g) => (
                 <SelectItem key={g} value={g}>
