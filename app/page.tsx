@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import {
   ArrowRight,
@@ -83,7 +84,16 @@ export default function HomePage() {
     <>
       {/* Hero */}
       <section className="gradient-hero relative overflow-hidden">
-        <div className="mx-auto max-w-7xl px-4 py-24 sm:px-6 sm:py-32 lg:px-8 lg:py-36">
+        <Image
+          src="https://images.unsplash.com/photo-1760180139823-527522243bae?auto=format&fit=crop&w=2000&q=80"
+          alt="Illuminated billboards and light trails on a busy city street at night"
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover opacity-40"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-neutral-950 via-neutral-950/80 to-neutral-950/20" />
+        <div className="relative mx-auto max-w-7xl px-4 py-24 sm:px-6 sm:py-32 lg:px-8 lg:py-36">
           <div className="max-w-2xl">
             <span className="animate-fade-up inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-amber-300">
               <MapPin className="h-3.5 w-3.5" /> Lagos, Nigeria
